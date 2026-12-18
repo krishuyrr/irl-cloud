@@ -1,0 +1,14 @@
+services:
+  cloudrelay:
+    build: .
+    container_name: cloudrelay-studio
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+      - "9000:9000/udp"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - SRT_PORT=9000
+    volumes:
+      - ./data:/app/data

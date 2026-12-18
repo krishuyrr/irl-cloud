@@ -1,0 +1,6 @@
+{
+  "name": "CloudRelay Studio",
+  "description": "Open-source 24/7 cloud IRL stream relay, automatic BRB failover server, multi-platform channel live detector (Kick, YouTube, Twitch), and automated local media broadcaster.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
